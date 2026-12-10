@@ -29,11 +29,11 @@ const DICT = {
       shuffle: 'Barajar', sort: 'Ordenar', close: 'Cerrar', prev: 'Anterior', next: 'Siguiente',
     },
     news: {
-      title: 'Firma el pacto.',
+      title: 'Recibe novedades.',
       text: 'Entérate antes que nadie de nuestros próximos videojuegos, eventos, proyectos y lanzamientos.',
       latest: 'Oblatio Solis ya se puede descargar en itch.io para Windows.',
       placeholder: 'tu@correo.com',
-      hold: 'Mantén pulsado para sellar', sealing: 'Sellando…', sending: 'Enviando…',
+      hold: 'Mantén pulsado para enviar', sealing: 'Enviando…', sending: 'Enviando…',
       ok: 'Pacto sellado. Gracias.', invalid: 'Escribe un correo válido antes de sellar.',
       storeTitle: 'Descubre nuestros productos exclusivos.', storeBtn: 'Preguntar por la tienda',
     },
