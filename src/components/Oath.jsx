@@ -4,7 +4,7 @@ import { sendMessage } from '../lib/send.js'
 
 const HOLD_MS = 900
 
-// Newsletter como pacto: se firma manteniendo pulsado el sello de cera (o con Enter/Espacio).
+
 export default function Oath() {
   const { t } = useLang()
   const [email, setEmail] = useState('')
